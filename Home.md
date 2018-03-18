@@ -10,9 +10,14 @@
 * [[SSD1322]]
 * [[SH1106]]
 ### Color
+* [[SSD1330]]
 * [[SSD1331]]
 * [[SSD1351]]
 * [[SSD1327]] (grayscale)
+* [[LD7134]]
+* [[SEPS114]]
+* [[SEPS525]]
+
 ## TFT/LCD
 ### Mono
 * [[PCD8544]] (Nokia 5110)
