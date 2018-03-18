@@ -12,7 +12,7 @@
 * [[SSD1327]] (grayscale)
 ## TFT/LCD
 ### Mono
-* [[PCD8544]] (nokia)
+* [[PCD8544]] (Nokia 5110)
 ### Color
 * [[ST7735]]
 * [[ST7789]]
