@@ -27,7 +27,7 @@
 * [[LD7134]]
 * [[SEPS114]]
 * [[SEPS525]]
-# Character
+## Character
 * [[SSD1311]]
 
 ## TFT/LCD
