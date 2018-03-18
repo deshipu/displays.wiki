@@ -1,0 +1,20 @@
+
+# Display Controllers
+## OLED
+### Mono
+* [[SSD1306]]
+* [[SSD1307]]
+* [[SH1106]]
+* [[SSD1327]]
+### Color
+* [[SSD1331]]
+* [[SSD1351]]
+* [[SSD1327]] (grayscale)
+## TFT/LCD
+### Mono
+* [[PCD8544]] (nokia)
+### Color
+* [[ST7735]]
+* [[ST7789]]
+* [[ILI9341]]
+* [[HX8340]]
