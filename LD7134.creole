@@ -1,0 +1,9 @@
+= Controller =
+* Maximum resolution: 96×96 (288×96 grayscale)
+* Interfaces: [[6-bit Parallel]], [[8-bit Parallel]], [[16-bit Parallel]]
+* Colors: [[RGB565]], 5-bit grayscale, 1-bit mono
+* Datasheet: https://www.crystalfontz.com/controllers/LDT/LD7134/145/
+
+= Displays =
+
+= Libraries =
