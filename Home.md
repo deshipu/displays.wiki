@@ -2,6 +2,7 @@
 # Display Controllers
 ## OLED
 ### Mono
+* [[SSD1305]]
 * [[SSD1306]]
 * [[SSD1307]]
 * [[SSD1308]]
