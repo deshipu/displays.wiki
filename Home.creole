@@ -1,0 +1,45 @@
+
+= Display Controllers =
+== OLED ==
+=== Mono ===
+
+|= Chip |= Max Resolution |
+| [[SSD1306]] | 128×64 |
+| [[SSD1307]] | 128×39 |
+| [[SSD1308]] | 128×64 |
+| [[SSD1309]] | 128×64 |
+| [[SSD1316]] | 128×39 |
+| [[SSD1317]] | 128×96 |
+| [[SSD1325]] | 128×80 |
+| [[SSD1326]] | 256×32 |
+| [[SH1106]] | 132×64 |
+
+=== Grayscale ===
+|= Chip |= Max Resolution |
+| [[SSD1322]] | 480×120 (4-bit grayscale) |
+| [[SSD1327]] | 128×128 (4-bit grayscale) |
+
+=== Color ===
+|= Chip |= Max Resolution |
+| [[SSD1331]] | 96×64 |
+| [[SSD1351]] | 128×128 |
+| [[SSD1353]] | 160×132 |
+| [[SSD1355]] | 128×160 |
+| [[LD7134]] | |
+| [[SEPS114]] | |
+| [[SEPS525]] | |
+
+=== Character ===
+|= Chip |= Max Resolution |
+| [[SSD1311]] | 100×32 (20×4 characters) |
+
+== TFT/LCD ==
+=== Mono ===
+* [[PCD8544]] (Nokia 5110)
+=== Color ===
+* [[ST7735]]
+* [[ST7789]]
+* [[ILI9163]]
+* [[ILI9341]]
+* [[HX8340]]
+=== Character ===
