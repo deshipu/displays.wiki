@@ -37,8 +37,9 @@
 
 
 === Character ===
-|= Chip |= Max Resolution |
-| [[SSD1311]] | 100×32 (20×4 characters) |
+|= Chip |= Max Resolution |= Breakouts |
+| [[SSD1311]] | 100×32 (20×4 characters) | |
+| [[WS0010]] | | [[16x2|https://www.adafruit.com/product/823]] |
 
 == TFT/LCD ==
 === Mono ===
@@ -93,7 +94,6 @@
 === Character ===
 
 |= Chip |= Max Resolution |= Breakouts |
-| [[WS0010]] | | [[16x2|https://www.adafruit.com/product/823]] |
 | [[HD44780-compatible]] | | [[20x4 black on RGB|https://www.adafruit.com/product/499]] [[20x4 RGB on black|https://www.adafruit.com/product/498]] [[16x2 RGB on black|https://www.adafruit.com/product/399]] [[16x2 white on blue|https://www.adafruit.com/product/1447]] [[20x4 white on blue|https://www.adafruit.com/product/198]] [[16x2 white on blue|https://www.adafruit.com/product/181]] [[16x2 black on RGB|https://www.adafruit.com/product/398]] |
 
 == RGB LED ===
