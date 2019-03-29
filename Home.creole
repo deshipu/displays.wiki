@@ -16,7 +16,7 @@
 | [[SSD1317]] | 128×96 | |
 | [[SSD1325]] | 128×80 | [[2.7" 128x64|https://www.adafruit.com/product/2674]] |
 | [[SSD1326]] | 256×32 | |
-| [[SSD1329]] | 96×96 | |
+| [[SSD1329]] | 96×96 | 1.12" 96×96 |
 
 === Grayscale ===
 |= Chip |= Max Resolution |
