@@ -58,6 +58,7 @@
 | [[SHARP memory]] | | [[1.3" 168x144|https://www.adafruit.com/product/3502]] |
 | [[ST7565]] | | [[128x64 dark grey on RGB|https://www.adafruit.com/product/250]] |
 | [[ST7567]] | | [[2.15" 128x64 black on RGB pi|https://shop.pimoroni.com/products/gfx-hat]] |
+| [[KS0108]] | | [[128x64 white on blue|https://www.adafruit.com/product/188]] |
 
 === Color ===
 |= Chip |= Max Resolution |= Breakouts |
@@ -75,7 +76,6 @@
 | [[ILI9341]] | 240×320 | [[2.8" 240x320|https://www.adafruit.com/product/2090]] [[3.2" 240x320|https://www.adafruit.com/product/1743]] [[2.4" 320x240 FW|https://www.adafruit.com/product/3315]] [[2.4"  240x320|https://www.adafruit.com/product/2478]] [[2.8" 240x320 |https://www.adafruit.com/product/1770]]|
 | [[ILI9486]] | | |
 | [[IST3020]] | | |
-| [[KS0108]] | | [[128x64 white on blue|https://www.adafruit.com/product/188]] |
 | [[LC7981]] | | |
 | [[LD50T6160]] | | |
 | [[LD7032]] | | |
